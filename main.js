@@ -1235,7 +1235,7 @@ function projectHTML(p) {
     <p>${esc(p.description)}</p>
     <div class="chips">${p.tech.map((t) => `<span>${esc(t)}</span>`).join('')}</div>
     <div class="actions">
-      ${p.link ? `<a class="btn primary" href="${esc(p.link)}" target="_blank" rel="noopener">Watch the demo</a>` : ''}
+      ${p.link ? `<a class="btn primary" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.linkLabel ?? 'Watch the demo')}</a>` : ''}
       ${p.code ? `<a class="btn${p.link ? '' : ' primary'}" href="${esc(p.code)}" target="_blank" rel="noopener">Source code</a>` : ''}
       <a class="btn" href="${esc(profile.socials.github)}" target="_blank" rel="noopener">GitHub</a>
     </div>`;
