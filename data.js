@@ -109,6 +109,8 @@ export const projects = [
     image: P + 'replique.webp',
     link: 'https://replique-jf4q.onrender.com/',
     linkLabel: 'Try it live',
+    video: P + 'replique-ad.mp4',
+    poster: P + 'replique-ad-poster.jpg',
     code: 'https://github.com/AhmedBourazza/coach-langues',
   },
   {
